@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 \# Week 1 Assessment - Task 4
 
 
@@ -18,3 +19,6 @@ Pandas, Jupyter Notebook, and Git.
 
 Setup instructions will be added during the analysis.
 
+=======
+# week1-assessment
+>>>>>>> 7b5a3ac064e763759fe50df9cfa05e61d42b92d8
