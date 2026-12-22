@@ -1,0 +1,9 @@
+TASK 4 - EMPLOYEE DATA ANALYSIS
+
+1. Employee data was loaded using Pandas.
+2. Dataset rows and columns were inspected.
+3. Missing values and duplicate records were checked.
+4. Duplicate records were removed.
+5. Employees from Chennai were identified.
+6. Employee data analysis was performed using Python.
+7. Data visualization was created using Matplotlib.
